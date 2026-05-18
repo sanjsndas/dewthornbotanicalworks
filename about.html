@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Dewthorn Botanical Works</title>
+    <style>
+        :root {
+            --primary-red: #B22222;
+            --bright-yellow: #FFD700;
+            --soft-white: #FFF9E3;
+            --dark-text: #2D2D2D;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            background-color: var(--soft-white);
+            color: var(--dark-text);
+        }
+
+        header {
+            background-color: var(--primary-red);
+            color: var(--bright-yellow);
+            padding: 2rem 10%;
+            text-align: center;
+            border-bottom: 5px solid var(--bright-yellow);
+        }
+
+        nav {
+            background: #800000;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        h2 { color: var(--primary-red); border-left: 5px solid var(--bright-yellow); padding-left: 10px; }
+        
+        .mission-statement {
+            font-style: italic;
+            font-size: 1.2rem;
+            color: #555;
+            text-align: center;
+            margin: 40px 0;
+            padding: 20px;
+            border-top: 1px solid #ddd;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border: 1px solid #ddd;
+            border-bottom: 4px solid var(--primary-red);
+        }
+
+        footer {
+            background-color: var(--primary-red);
+            color: white;
+            padding: 3rem 10%;
+            margin-top: 50px;
+            border-top: 5px solid var(--bright-yellow);
+        }
+
+        .yellow-accent { color: var(--bright-yellow); }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>About Dewthorn Botanical</h1>
+    <p>Our Heritage, Our Growth, Our Roots</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="terms.html">Terms Of Privacy</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="cookies.html">Cookies Policy</a>
+</nav>
+
+<div class="container">
+    <h2>Our Story</h2>
+    <p>
+        Founded in the heart of Bloomfield, Dewthorn Botanical Works began as a small greenhouse experiment in sustainable horticulture. What started with a single tray of heirloom seeds has blossomed into a premier destination for gardeners, landscape architects, and plant enthusiasts nationwide.
+    </p>
+
+    <div class="mission-statement">
+        "Our mission is to bridge the gap between scientific botanical excellence and the art of home gardening, ensuring every leaf thrives under the mastery of earth."
+    </div>
+
+    <h2>Why the Dewthorn Method?</h2>
+    <p>
+        We don't just sell plants; we provide the biological blueprints for success. Our team of horticulturalists specializes in:
+    </p>
+    <ul>
+        <li><strong>Soil Synthesis:</strong> Custom nutrient profiles for diverse climates.</li>
+        <li><strong>Heirloom Preservation:</strong> Protecting the genetic diversity of traditional flora.</li>
+        <li><strong>Eco-Aesthetics:</strong> Designing landscapes that are as functional for the local ecosystem as they are beautiful to the eye.</li>
+    </ul>
+
+    <div class="team-grid">
+        <div class="card">
+            <h3>Horticultural Mastery</h3>
+            <p>Our experts bring decades of experience in plant pathology and soil science to every project we undertake.</p>
+        </div>
+        <div class="card">
+            <h3>Sustainable Vision</h3>
+            <p>We prioritize organic pest management and water-conscious irrigation techniques in all our botanical works.</p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div style="display: flex; justify-content: space-between; flex-wrap: wrap;">
+        <div>
+            <h3 class="yellow-accent">Dewthorn Botanical Works</h3>
+            <p>Cultivating Excellence Since 2010.</p>
+        </div>
+        <div>
+            <h3 class="yellow-accent">Location</h3>
+            <p>123 Verdant Lane<br>Bloomfield, ST 56789</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

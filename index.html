@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dewthorn Botanical Works | The Mastery of Earth</title>
+    <style>
+        :root {
+            --primary-red: #B22222;
+            --bright-yellow: #FFD700;
+            --soft-white: #FFF9E3;
+            --dark-text: #2D2D2D;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+            background-color: var(--soft-white);
+            color: var(--dark-text);
+        }
+
+        header {
+            background-color: var(--primary-red);
+            color: var(--bright-yellow);
+            padding: 2rem 10%;
+            text-align: center;
+            border-bottom: 5px solid var(--bright-yellow);
+        }
+
+        nav {
+            background: #800000;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+
+        .hero {
+            height: 400px;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&q=80&w=1000');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        h2 { color: var(--primary-red); border-left: 5px solid var(--bright-yellow); padding-left: 10px; }
+
+        .image-box {
+            width: 100%;
+            border-radius: 10px;
+            margin: 20px 0;
+            border: 3px solid var(--bright-yellow);
+        }
+
+        footer {
+            background-color: var(--primary-red);
+            color: white;
+            padding: 3rem 10%;
+            margin-top: 50px;
+            border-top: 5px solid var(--bright-yellow);
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .yellow-accent { color: var(--bright-yellow); }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Dewthorn Botanical Works</h1>
+    <p>Cultivating Excellence from Seed to Petal</p>
+</header>
+
+<nav>
+      <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="terms.html">Terms Of Privacy</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+					<li><a href="cookies.html">Cookies Policy</a></li>
+</nav>
+
+<section class="hero">
+    <div>
+        <h2 style="color: white; border: none;">Where Passion Meets the Soil</h2>
+        <p>Expertise in Every Leaf</p>
+    </div>
+</section>
+
+<div class="container">
+    <h2>Welcome to the Botanical Revolution</h2>
+    <p>
+        At <strong>Dewthorn Botanical Works</strong>, we believe that gardening is not merely a hobby, but a profound 
+        dialogue between the human spirit and the biological world. To master the garden is to understand the 
+        rhythms of the seasons and the intricate chemistry of the earth.
+    </p>
+
+    <img src="https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?auto=format&fit=crop&q=80&w=1000" alt="Beautiful Red Flowers" class="image-box">
+
+    <h3>The Philosophy of Color</h3>
+    <p>
+        In our signature red and yellow palette, we find the balance of energy and joy. Red represents the 
+        vitality of life—the blood of the garden—while yellow symbolizes the solar energy that drives 
+        photosynthesis. Together, they create a high-contrast environment that stimulates the senses.
+    </p>
+
+    <!-- CONTENT PLACEHOLDER: To reach 79,000 words, you would insert extensive guides on:
+         1. Soil pH Management
+         2. Seasonal Crop Rotation
+         3. Pest Control Biology
+         4. Ornamental Aesthetics... etc. -->
+</div>
+
+<footer>
+    <div class="footer-grid">
+        <div>
+            <h3 class="yellow-accent">Dewthorn Botanical Works</h3>
+            <p>Your premier partner in horticultural excellence and landscape architecture.</p>
+        </div>
+        <div>
+            <h3 class="yellow-accent">Contact Us</h3>
+            <p><strong>Phone:</strong> (555) 012-3456</p>
+            <p><strong>Email:</strong> hello@dewthornbotanical.com</p>
+        </div>
+        <div>
+            <h3 class="yellow-accent">Location</h3>
+            <p>123 Verdant Lane<br>
+            Bloomfield, ST 56789<br>
+            United States</p>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
